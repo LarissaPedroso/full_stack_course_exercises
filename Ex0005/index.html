@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+</head>
+<body>
+    <!--
+    Tabela é composta de linhas que sao compostas por celulas
+    -> caption => serve para dar um título ou descricao da tabela
+    -> tr(table row) => sao linhas
+    -> th(table header) => define o cabecalho de uma tabela
+        - dentro de th podemos ter o scope que é usado mais para acessibilidade e semântica. Nele podemos dizer a quem o título está se referindo a apenas uma linha ou mais, a apenas uma coluna ou mais
+    -> td(table data) => colocar os dados dentro da tabela / celula de dados da tabela
+    -->
+    
+    <h1>Trabalhando com Tabelas</h1>
+
+    <caption>Tabela de Serviços</caption>
+    <table border="1">
+        <tr>
+            <th>Ordem</th>
+            <th>Serviço</th>
+            <th>Preço</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Limpeza</td>
+            <td>R$200,00</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Pintura</td>
+            <td>R$500,00</td>
+        </tr>
+    </table>
+
+</body>
+</html>

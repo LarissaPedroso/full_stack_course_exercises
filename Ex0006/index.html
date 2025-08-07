@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <!-- Formulário
+    -> form => formulário
+    -> label => rótulo do input
+    -> for => deve ser igual ao id do input correspondente
+    -> input => entrada
+        - type por padrao é text
+    -> placeholder => espaco reservado, texto que fica dentro do campo, para ajudar o usuário a saber o que deve digitar
+    -> required => obrigatório passar algo
+    -->
+    <form>
+        <label for="pnome">Primeiro Nome</label>
+        <input type="text" id="pnome" name="pnome" placeholder="digite seu primeiro nome" required> <br><br>
+
+        <!-- uma outra forma de usar sem precisar do for -->
+        <label>Último Nome 
+            <input type="text" name="unome" placeholder="digite seu último nome" required> <br><br>
+        </label> 
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="digite seu email" required> <br><br>
+
+        <label for="nascimento">Data de Nascimento</label>
+        <input type="date" name="nascimento" id="nascimento" required> <br><br>
+
+        <!-- Tipo radio 
+            -> checked => deixar já um radio marcado
+         -->
+         <label> <strong>Qual é seu nível como Programador</strong> </label> <br><br>
+         
+         <label>
+            <input type="radio" name="nivel" value="iniciante" checked> Comecei a menos de 1 mês 
+         </label>
+
+         <label>
+            <input type="radio" name="nivel" value="intermediario"> Comecei a mais de 1 mês e menos que 6 meses
+         </label>
+
+         <label>
+            <input type="radio" name="nivel" value="avancado"> Comecei a mais de 6 mês <br><br>
+         </label>
+
+        <!-- Tipo select 
+         -> selected => opcao selecionada por padrao
+         -> disabled => opcao desabilitada, o usuário nao pode selecionar essa opcao
+         -> value => valor que vai ser enviado para o servidor e que pode ser acessado pelo js, se o valor nao for passado ele pega o texto depois do option.
+         -->
+          <label for="escolaridade"><strong>Qual é a sua escolaridade</strong></label>
+          <select id="escolaridade" required>
+            <option selected disabled value="">Selecione</option>
+            <option value="option1">Ensino básico</option>
+            <option value="option2">Ensino médio</option>
+            <option value="option3">Ensino superior</option>
+          </select> <br><br>
+        
+        <!-- Tipo checkbox 
+         -> checkbox = podemos selecionar mais de uma opcao
+         -> se nao colocarmos o name o campo nao é enviado ao servidor
+         -> se nao colocarmos o value por padrao é definido 'on' e o servidor receberá esse valor, mas nao saberá o que é
+         -->
+          <label><strong>Selecione as tecnologias que você conhece:</strong></label>
+
+          <input type="checkbox" name="tecnologia1" id="tecnologia1" value="HTML">
+          <label for="tecnologia1">HTML</label>
+
+          <input type="checkbox" name="tecnologia2" id="tecnologia2" value="CSS">
+          <label for="tecnologia2">CSS</label>
+
+          <input type="checkbox" name="tecnologia3" id="tecnologia3" value="JavaScript">
+          <label for="tecnologia3">JavaScript</label>
+
+        <br><br>
+        <input type="submit" value="Cadastrar">
+    </form>
+</body>
+</html>

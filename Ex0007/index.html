@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width='device-width', initial-scale=1.0">
+    <title>Vídeo</title>
+</head>
+<body>
+    <!--
+    -> é bom usar a ext .mp4 ou .mpeg
+    -> controls => para conseguir manipular o vídeo, ou seja, dar play, pausar, aumentar a tela, etc..
+    -> poster => thumbnail (pré visualizacao de algo)
+    -> loop => video inciar novamente ao terminar
+    -> muted => iniciar mutado
+    -> autoplay => o vídeo dá play ao entrar no site
+    -->
+    <h1>Assista o vídeo abaixo</h1>
+    <video poster="thumb.png" src="natureza.mp4" width="420" height="340" controls loop muted></video><br><br>
+
+    <!--O código abaixo é melhor, pois
+     -> permite colocar múltiplos formatos 
+         - compatibilidade com navegadores antigos, visto que podemos colocar mais de um type
+         - o correto é colocar mais de 1 formato, ex:
+            <source src="natureza.mp4" type="video/mp4">
+            <source src="natureza.webm" type="video/webm">
+            <source src="natureza.ogv" type="video/ogg">
+    -->
+    <video poster="thumb.png" width="420" height="340" controls loop muted autoplay> 
+        <source src="natureza.mp4" type="video/mp4">
+    </video><br><br>
+
+    <!--Audio
+        -> Deve usar audio/mpeg sempre que o arquivo de áudio for MP3, porque esse é o tipo MIME oficial reconhecido pelo HTML e pelos navegadores.
+        -> se utilizar o mp3 nao ocorrerá um erro, mas por padrão utiliza-se mpeg
+    -->
+    <h1>Escute o aúdio abaixo</h1>
+    <audio controls loop autoplay muted>
+        <source src="curso.mp3" type="audio/mpeg">
+    </audio><br><br>
+
+    <!-- Usando Iframe
+        -> i => inline
+        ->frame => quadro
+        -> é uma tag HTML usada para inserir outra página HTML dentro da sua página — como se fosse uma “janela” que mostra outro site ou documento.
+    -->
+    <iframe src="https://www.pexels.com/pt-br/video/elegante-configuracao-matinal-com-cha-e-flores-30946899/" width="600" height="400"></iframe>
+</body>
+</html>
