@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    /* Aplicando reset, para nao ficar aqueles espacoes em branco */
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 180vh; 
+}
+
+.container {
+    background-color: #121212;
+    height: 500px;
+    margin: 50px;
+    display: flex; 
+    flex-direction: row;
+}
+
+.area {
+    width: 100px;
+    height: 100px;
+    flex-basis: 400px; /*tamanho inicial do item antes do espaco ser dividido*/
+    flex-grow: 1; /*Quanto um item cresce*/
+}
+
+.item-1 {
+    background-color: red;
+    flex-shrink: 1; /*Quanto irá encolher se a tela diminuir*/
+}
+
+.item-2 {
+    background-color: blue;
+    flex-shrink: 2;
+}
+
+.item-3 {
+    background-color: green;
+    flex-shrink: 1;
+}

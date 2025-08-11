@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    /* Aplicando reset, para nao ficar aqueles espacoes em branco */
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 180vh; 
+}
+
+.container {
+    background-color: #121212;
+    height: 500px;
+    margin: 50px;
+    /* Ativando FLEXBOX no container */
+    display: flex; 
+    flex-direction: row;/*Por padrao ele deixa em linha(row)*/
+    /* flex-direction: column-reverse; Podemos fazer isso para inverter a ordem*/
+}
+
+.area {
+    width: 100px;
+    height: 100px;
+}
+
+.item-1 {
+    background-color: red;
+    flex: 1;
+}
+
+.item-2 {
+    background-color: blue;
+    /* flex: 2; */
+}
+
+.item-3 {
+    background-color: green;
+    /* flex: 1; */
+}

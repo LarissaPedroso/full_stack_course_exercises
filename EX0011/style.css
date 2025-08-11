@@ -1,0 +1,9 @@
+.exemplo1 { /*Quando o seletor está chamando uma class usamos '.'*/
+    color: aquamarine;
+    text-align: center;
+}
+
+#exemplo2 { /*Quando o seletor está chamando um id usamos '#'*/
+    color: blueviolet;
+    text-shadow: darkblue;
+}

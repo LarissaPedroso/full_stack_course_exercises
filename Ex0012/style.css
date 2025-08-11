@@ -1,0 +1,39 @@
+
+/* CORES */
+/* Cor Padrão, nã0 muito utilizada */
+#exemplo01 {
+    color: gray;
+}
+
+/* rgb => red, green, blue
+    recebe o valor de 0 - 255
+*/
+#exemplo02 {
+    color: rgb(0, 200, 19);
+}
+
+/* rgba =>   red, green, blue, alpha(opacidade)
+    a => vai de 1 - 0
+*/
+#exemplo03 {
+    color: rgba(100, 100, 100, 0.5);
+}
+
+/* hexadecimal */
+#exemplo04 {
+    color: #ff48c5;
+}
+
+/* FONTES */
+
+#exemplo05 {
+    font-family: sans-serif; /*serif é umas bordinhas que tem na letra*/
+}
+
+#exemplo06 {
+    font-family: Arial, Helvetica, sans-serif;  /*Temos 3 opcoes de fontes, caso alguma não carregue, o sans-serif é aceito por todos*/
+}
+
+#exemplo07 {
+    font-family: "Leckerli One", cursive;
+}

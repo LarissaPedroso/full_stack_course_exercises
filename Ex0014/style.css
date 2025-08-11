@@ -1,0 +1,42 @@
+* { /* '*'seletor global*/
+    box-sizing: border-box; /* - A largura e altura já incluem o conteúdo, o padding e a borda.
+- Ou seja, o navegador não soma nada além do que você definiu. */ 
+}
+
+body {
+    font-family: "Leckerli One", cursive;
+}
+
+.container {
+    background-color: rgba(21, 9, 9, 0.835);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    border: 7px solid rgb(74, 16, 16);
+    border-radius: 8px;
+    width: 700px;
+    margin: auto;
+    padding: 50px;
+}
+
+.rede-social h2 {
+    text-align: center;
+}
+
+.rede-social ul {
+    padding: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.rede-social li {
+    margin-bottom: 12px;
+}
+
+.rede-social a {
+    text-decoration: none;
+    color: rgb(49, 48, 48);
+}
+
+.rede-social a:hover {
+    color: rgb(121, 33, 33);
+}
