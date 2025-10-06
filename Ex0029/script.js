@@ -1,0 +1,25 @@
+var res = document.getElementById("res");
+var lista = ["Matheus", "Ana", "Carla", "Pedro"];
+var qtd = lista.length;
+var ordenar = lista.sort();
+var primeiroAluno = lista[0];
+var ultimoAluno = lista[lista.length - 1];
+var posicaoAluno = lista.indexOf("Matheus");
+var adicionarAluno = lista.push("José");
+// var removendoPrimeiroAluno = lista.shift();
+// var removendoUltimoAluno = lista.pop();
+
+res.innerHTML += `Esses são os nomes dos alunos presentes: ${lista} <br/>`;
+res.innerHTML += `Alunos presentes em ordem alfabética: ${ordenar} <br/>`;
+res.innerHTML += `Quantidade de alunos presentes: ${qtd} <br/>`;
+res.innerHTML += `O primeiro aluno da lista é o: ${primeiroAluno} <br/>`;
+res.innerHTML += `O último aluno da lista é o: ${ultimoAluno} <br/>`;
+res.innerHTML += `O Matheus é o ${posicaoAluno} aluno da lista <br/>`;
+res.innerHTML += `Nome atualizada ${(lista[0] = "Ana Luíza")} <br/>`;
+res.innerHTML += `Nome alterado, lista atualizada: ${lista} <br/>`;
+res.innerHTML += `Novo aluno adicionado, lista atualizada: ${lista} <br/>`;
+res.innerHTML += `Remover ${lista.shift()}, a primeira aluno <br/>`;
+res.innerHTML += `Lista atualizada: ${lista} <br/>`;
+res.innerHTML += `Remover ${lista.pop()}, o último aluno <br/>`;
+res.innerHTML += `Lista atualizada: ${lista} <br/>`;
+res.innerHTML += `Lista atualizada: ${lista.join(", ")} <br/>`;

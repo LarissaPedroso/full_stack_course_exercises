@@ -1,0 +1,6 @@
+// Crie uma string que contenha o dia de hoje, exemplo:
+
+// let hoje = '20/07/2019';
+
+//  Separe essa data em variaveis dia onde contenha apenas o dia,
+// mes onde contenha apenas o mes, e ano onde contenha apenas o ano.
